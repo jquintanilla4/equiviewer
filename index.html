@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Equirectangular Viewer</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <h1>Equirectangular Snapshot Viewer</h1>
+
+    <div class="controls">
+      <label for="imageInput">Load 360° Image</label>
+      <input id="imageInput" type="file" accept="image/*" />
+      <button id="snapshotBtn" disabled>Save Snapshot</button>
+    </div>
+
+    <div class="viewer-wrapper">
+      <canvas id="viewer"></canvas>
+      <div class="resize-handle" aria-hidden="true"></div>
+    </div>
+
+    <p class="status" id="status">Waiting for image…</p>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
